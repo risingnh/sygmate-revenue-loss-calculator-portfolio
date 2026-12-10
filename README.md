@@ -24,13 +24,13 @@ It is developed as a modular WordPress product with a focus on usability, extens
 
 Get an overview of visitors, anonymous calculations, email leads, and revenue-oriented activity.
 
-screenshots/dashboard-preview.png
+![Sygmate Revenue Intelligence Dashboard](screenshots/dashboard-preview.png)
 
 ### 02 — Front-End Calculator
 
 A visitor-facing calculator experience with input and result views.
 
-screenshots/calculator-showcase.png
+![Sygmate Revenue Loss Calculator Showcase](screenshots/calculator-showcase.png)
 
 ---
 
