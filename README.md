@@ -26,6 +26,10 @@ The plugin is organized into focused PHP classes for administration, calculator 
 
 See [Architecture](docs/architecture.md), [Feature map](docs/feature-map.md), and [Review notes](docs/review-notes.md).
 
+## Dashboard Preview
+
+![Sygmate Revenue Intelligence Dashboard](screenshots/Sygmate Revenue Intelligence Dashboard.png)
+
 ## Installation / usage
 
 This portfolio repository does not contain an installable plugin package. For a demonstration or evaluation copy, contact the project owner.
