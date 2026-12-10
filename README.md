@@ -26,9 +26,13 @@ The plugin is organized into focused PHP classes for administration, calculator 
 
 See [Architecture](docs/architecture.md), [Feature map](docs/feature-map.md), and [Review notes](docs/review-notes.md).
 
-## Dashboard Preview
+## Project Preview
 
-![Sygmate Revenue Intelligence Dashboard](screenshots/Sygmate Revenue Intelligence Dashboard.png)
+### 1. Admin Dashboard
+![Sygmate Revenue Intelligence Dashboard](screenshots/dashboard-preview.png)
+
+### 2. Revenue Loss Calculator – Front Side & Back Side
+![Sygmate Revenue Loss Calculator Showcase](screenshots/calculator-showcase.png)
 
 ## Installation / usage
 
