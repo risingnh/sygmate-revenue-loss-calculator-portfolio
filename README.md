@@ -2,7 +2,16 @@
 
 ### Revenue Loss Calculator
 
-\<p align="center">   \<strong>Build. Automate. Optimize.\</strong>   \<br />   A WordPress-powered revenue intelligence and lead management solution.   \<br />\<br />   \<img src="[https://img.shields.io/badge/WordPress-6.0%2B-21759B?style=for-the-badge&logo=wordpress&logoColor=white](https://img.shields.io/badge/WordPress-6.0%2B-21759B?style=for-the-badge\&logo=wordpress\&logoColor=white)" alt="WordPress" />   \<img src="[https://img.shields.io/badge/PHP-7.4%2B-777BB4?style=for-the-badge&logo=php&logoColor=white](https://img.shields.io/badge/PHP-7.4%2B-777BB4?style=for-the-badge\&logo=php\&logoColor=white)" alt="PHP" />   \<img src="[https://img.shields.io/badge/Elementor-Integrated-92003B?style=for-the-badge&logo=elementor&logoColor=white](https://img.shields.io/badge/Elementor-Integrated-92003B?style=for-the-badge\&logo=elementor\&logoColor=white)" alt="Elementor" />   \<img src="[https://img.shields.io/badge/Version-2.1.0-F04A24?style=for-the-badge](https://img.shields.io/badge/Version-2.1.0-F04A24?style=for-the-badge)" alt="Version" /> \</p>
+<p align="center">
+  <strong>Build. Automate. Optimize.</strong>
+  <br />
+  A WordPress-powered revenue intelligence and lead management solution.
+  <br /><br />
+  <img src="https://img.shields.io/badge/WordPress-6.0%2B-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="WordPress" />
+  <img src="https://img.shields.io/badge/PHP-7.4%2B-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/Elementor-Integrated-92003B?style=for-the-badge&logo=elementor&logoColor=white" alt="Elementor" />
+  <img src="https://img.shields.io/badge/Version-2.1.0-F04A24?style=for-the-badge" alt="Version" />
+</p>
 
 ---
 
@@ -87,7 +96,14 @@ This project demonstrates practical WordPress plugin development and product eng
 
 ## Technology Stack
 
-\<p>   \<img src="[https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white](https://img.shields.io/badge/PHP-777BB4?style=flat-square\&logo=php\&logoColor=white)" alt="PHP" />   \<img src="[https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white](https://img.shields.io/badge/WordPress-21759B?style=flat-square\&logo=wordpress\&logoColor=white)" alt="WordPress" />   \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)" alt="JavaScript" />   \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=flat-square\&logo=css3\&logoColor=white)" alt="CSS3" />   \<img src="[https://img.shields.io/badge/Elementor-92003B?style=flat-square&logo=elementor&logoColor=white](https://img.shields.io/badge/Elementor-92003B?style=flat-square\&logo=elementor\&logoColor=white)" alt="Elementor" />   \<img src="[https://img.shields.io/badge/REST_API-005571?style=flat-square](https://img.shields.io/badge/REST_API-005571?style=flat-square)" alt="REST API" /> \</p>
+<p>
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white" alt="WordPress" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Elementor-92003B?style=flat-square&logo=elementor&logoColor=white" alt="Elementor" />
+  <img src="https://img.shields.io/badge/REST_API-005571?style=flat-square" alt="REST API" />
+</p>
 
 ---
 
@@ -179,10 +195,12 @@ See [LICENSE-NOTICE.md](LICENSE-NOTICE.md) for the project license notice.
 
 ---
 
-\<p align="center">
-&#x20; \<strong>SYGMATE\</strong>
-&#x20; \<br />
-&#x20; Build. Automate. Optimize.
-&#x20; \<br />\<br />
-&#x20; \<sub>Designed and developed under the Sygmate name.\</sub>
-\</p>
+---
+
+<p align="center">
+  <strong>SYGMATE</strong>
+  <br />
+  Build. Automate. Optimize.
+  <br /><br />
+  <sub>Designed and developed under the Sygmate name.</sub>
+</p>
