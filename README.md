@@ -190,7 +190,7 @@ See [LICENSE-NOTICE.md](LICENSE-NOTICE.md) for the project license notice.
 ## Developer
 
 **Project:** Sygmate Revenue Loss Calculator
-**Maintainer / Author attribution:** Sygmate
+**Maintainer / Author attribution:** Nafiz Hossain
 **GitHub:** [@risingnh](https://github.com/risingnh)
 
 ---
